@@ -9,6 +9,11 @@ resolution-markers = [
     "python_full_version < '3.9'",
 ]
 
+[options]
+
+[options.exclude-newer-package]
+ty = { timestamp = "0001-01-01T00:00:00Z", span = "PT0S" }
+
 [[package]]
 name = "annotated-doc"
 version = "0.0.4"

@@ -1,6 +1,7 @@
 version = 1
 revision = 5
 requires-python = ">=3.10"
+requires-preview-features = ["lock-without-metadata"]
 resolution-markers = [
     "python_full_version >= '3.11'",
     "python_full_version < '3.11'",

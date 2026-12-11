@@ -12,6 +12,11 @@ resolution-markers = [
     "python_full_version < '3.10'",
 ]
 
+[options]
+
+[options.exclude-newer-package]
+ty = { timestamp = "0001-01-01T00:00:00Z", span = "PT0S" }
+
 [[package]]
 name = "agent-detector"
 version = "2.0.0"
