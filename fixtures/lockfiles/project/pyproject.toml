@@ -51,7 +51,6 @@ platforms = [
   "linux_i686",
   "linux_armv7l",
 ]
-python-order = "desc"
 [[tool.nab.matrix.include]]
 python = ">=3.14"
 free-threaded = true

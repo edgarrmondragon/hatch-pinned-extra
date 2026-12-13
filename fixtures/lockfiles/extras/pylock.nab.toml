@@ -1642,14 +1642,15 @@ size = 212900
 sha256 = "c6bd2c9781915592b209160d0f017d4c7c82ad53075e6b0c24d2a89299e7f9e9"
 
 [tool.nab]
-nab-version = "0.0.32"
+nab-version = "0.0.33"
 created-at = 2026-11-24T00:00:00+00:00
 command-line = [
     "nab",
     "lock",
-    "pyproject.toml",
-    "--output=pylock.nab.toml",
-    "--project-uploaded-prior-to=2026-11-24T00:00:00Z",
+    "--output",
+    "pylock.nab.toml",
+    "--project-uploaded-prior-to",
+    "2026-11-24T00:00:00Z",
 ]
 input-path = "pyproject.toml"
 mode = "specific"
@@ -1660,6 +1661,6 @@ cli-project-overrides = [
 
 [tool.nab.validation]
 version = 1
-all-inputs-sha256 = "f26f94bc9a24af5777bb2db4ed3ea41920ab1a159808bcc04473aa8656f59460"
-selection-inputs-sha256 = "c2b4264dafe3c8d29d81c76c913f0c09b993d823cb97220dad99f7bc06f0e83b"
+all-inputs-sha256 = "384ee5630d983a72727cdd39b3443cc119e11dd95dba65d321bb95e6e4f54160"
+selection-inputs-sha256 = "b7ea3401318fbb99efdb5eb5c6e4d3f4fb4981522658bf83b3d92f1779858486"
 contents-sha256 = "2b90bdbb3bf983b169a51cf8f4269f5b2c621ace65bf67680d8fc39d66a9d0cd"
